@@ -1,0 +1,338 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fff9e6;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+#header {
+  background: linear-gradient(135deg, #d9534f, #ffcb05);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 3vw;
+  font-family: 'Pacifico', cursive;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.logo-icon {
+  font-size: 2em;
+  animation: bounce 1s infinite alternate;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
+
+
+.Buttons {
+  background-color: #ffcb05;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  animation: slideIn 1s ease-in-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.B {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.B:hover {
+  background-color: #e63946;
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.B:active {
+  opacity: 0.8;
+}
+
+.B1 {
+  background-color: #ffb400;
+}
+
+.B1:hover {
+  background-color: #d89f00;
+}
+
+
+#first {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('delivery-removed.png') no-repeat center center;
+  background-size: cover;
+  background-blend-mode: overlay;
+  background-color: rgba(217, 83, 79, 0.7);
+  height: 100vh;
+  position: relative;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  overflow: hidden;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+#first::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+#first > div {
+  position: relative;
+  z-index: 1;
+  animation: pulse 1.5s infinite alternate;
+}
+
+#caption {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #ffcb05;
+  font-weight: bold;
+}
+
+#bt {
+  background-color: #ffcb05;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.4s ease, transform 0.4s ease;
+  color: #d9534f;
+  border: 2px solid #d9534f;
+}
+
+#bt:hover {
+  background-color: #d9534f;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+  }
+}
+
+#second {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  text-align: center;
+  background-color: #ffcb05;
+  animation: fadeIn 2s ease-in-out;
+}
+
+#second img {
+  width: 100%;
+  height: 200px;      
+  object-fit: cover;   
+  border-radius: 15px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: 4px solid #d9534f;
+}
+
+#second img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+#second p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #d9534f;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  #header {
+    font-size: 4vw;
+  }
+  #first {
+    flex-direction: column;
+    height: auto;
+  }
+  #bt {
+    margin: 10px 0;
+  }
+}
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffc107, #ff9800); 
+}
+
+.login-form {
+  background-color: rgba(255, 255, 255, 0.9); 
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 80%;
+  max-width: 400px;
+}
+
+.login-form h2 {
+  color: #e65100; 
+  margin-bottom: 20px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: calc(100% - 24px); 
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.login-form input::placeholder {
+  color: #aaa;
+}
+
+.login-form button {
+  background-color: #ffb300; 
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #f57c00; 
+}
+
+
+.register-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffc107, #ff9800); 
+}
+
+.register-form {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 80%;
+  max-width: 400px;
+}
+
+.register-form h2 {
+  color: #e65100;
+  margin-bottom: 20px;
+}
+
+.register-form input[type="text"],
+.register-form input[type="password"],
+.register-form input[type="tel"] {
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: calc(100% - 24px);
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.register-form input::placeholder {
+  color: #aaa;
+}
+
+.register-form div label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+  text-align: left;
+}
+
+.register-form div input[type="radio"] {
+  margin-right: 5px;
+}
+
+.register-form button[type="submit"] {
+  background-color: #28a745; 
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
+.register-form button[type="submit"]:hover {
+  background-color: #218838;
+}

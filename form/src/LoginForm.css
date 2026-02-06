@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #ff6701, #ffcb05);
+  display: flex;
+  margin:auto;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.f {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 40px 35px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  width: 380px;
+  max-width: 90%;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.f:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.f h2 {
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.fname,
+.lname {
+  display: block;
+  text-align: left;
+  margin: 15px 0 5px;
+  font-weight: bold;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 14px 18px;
+  margin: 10px 0;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #fff;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  background-color: #f9f9f9;
+  border-color: #ff6701;
+  box-shadow: 0 0 8px rgba(255, 103, 1, 0.6);
+}
+
+input:focus + label,
+input:not(:placeholder-shown) + label {
+  font-size: 0.9rem;
+  color: #ff6701;
+  transform: translateY(-8px);
+}
+
+.b {
+  background: linear-gradient(90deg, #ff6701, #ffcb05);
+  color: white;
+  padding: 16px 0;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.4s ease, transform 0.2s ease;
+  width: 100%;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.b:hover {
+  background: linear-gradient(90deg, #d55a00, #ff6701);
+  transform: scale(1.05);
+}
+
+.b:active {
+  opacity: 0.9;
+}
+
+@media (max-width: 400px) {
+  .f {
+    padding: 30px 25px;
+    width: 90%;
+  }
+  .f h2 {
+    font-size: 1.8rem;
+  }
+  input[type="text"],
+  input[type="password"] {
+    font-size: 1rem;
+    padding: 12px 15px;
+  }
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.input-container {
+  position: relative;
+}

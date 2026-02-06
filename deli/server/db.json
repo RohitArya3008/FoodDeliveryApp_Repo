@@ -1,0 +1,54 @@
+{
+  "menu": [
+    {
+      "id": "1",
+      "name": "Paneer Frankie",
+      "price": 120,
+      "spiceLevels": [
+        "Mild",
+        "Medium",
+        "Spicy"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Spring Roll",
+      "price": 80,
+      "spiceLevels": [
+        "Mild",
+        "Medium"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "White Sauce Pasta",
+      "price": 150,
+      "spiceLevels": [
+        "None",
+        "Mild"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Masala Dosa",
+      "price": 90,
+      "spiceLevels": [
+        "Mild",
+        "Medium",
+        "Hot"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Veg Biryani",
+      "price": 180,
+      "spiceLevels": [
+        "Mild",
+        "Medium",
+        "Spicy",
+        "Extra Hot"
+      ]
+    }
+  ],
+  "cart": []
+}

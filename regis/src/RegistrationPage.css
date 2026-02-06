@@ -1,0 +1,80 @@
+/* RegistrationPage.css */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.registration-page {
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.form {
+  font-weight: bold;
+  margin: auto;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  border: solid 2px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.form2 {
+  width: 80%;
+  margin: auto;
+}
+
+table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+td {
+  padding: 10px 0;
+}
+
+.input-field {
+  width: calc(100% - 24px); /* Adjust for padding and border */
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.input-field:focus {
+  background-color: #f4d859;
+}
+
+input[type="radio"] {
+  margin: 0 5px;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #ff6701;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s;
+ 
+}
+
+.submit-button:hover {
+  background-color: #d55a00;
+}
+
+label {
+  font-size: 1.1rem;
+  color: rgb(105, 22, 9);
+}
